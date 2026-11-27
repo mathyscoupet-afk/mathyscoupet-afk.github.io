@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- Encodage : permet d'afficher les accents -->
+  <meta charset="utf-8">
+  <!-- Affichage correct sur téléphone -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio de Mathys, étudiant en classe préparatoire ECG à l'ESDHEM.">
+  <title>Portfolio de Mathys</title>
+  <!-- Lien vers la feuille de style -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- En-tête : présentation -->
+  <header class="profil">
+    <div class="avatar" aria-hidden="true">M</div>
+    <h1>Mathys</h1>
+    <p class="sous-titre">Étudiant en classe préparatoire ECG · ESDHEM</p>
+    <p class="intro">Curieux du lien entre l'entreprise et le numérique, j'apprends à concevoir des applications web utiles grâce à l'IA.</p>
+  </header>
+
+  <main>
+    <!-- Compétences -->
+    <section aria-labelledby="titre-competences">
+      <h2 id="titre-competences">Compétences</h2>
+      <ul class="liste-competences">
+        <li>HTML, CSS et JavaScript (bases)</li>
+        <li>Vibe coding avec un assistant IA</li>
+        <li>Publication de site avec GitHub Pages</li>
+        <li>Analyse économique et travail en équipe</li>
+      </ul>
+    </section>
+
+    <!-- Projets -->
+    <section aria-labelledby="titre-projets">
+      <h2 id="titre-projets">Projets</h2>
+      <article class="projet">
+        <h3>Mon portfolio en ligne</h3>
+        <p>Rôle : conception et publication. Résultat : ce site, hébergé gratuitement sur GitHub Pages.</p>
+      </article>
+      <article class="projet">
+        <h3>Analyse d'un site web</h3>
+        <p>Rôle : analyse. Résultat : décomposition d'une URL, inspection du code (F12) et repérage frontend / backend / base de données.</p>
+      </article>
+      <article class="projet">
+        <h3>Automatisation d'un formulaire (à venir)</h3>
+        <p>Rôle : conception. Objectif : relier un formulaire web à Zapier puis n8n pour gérer des inscriptions.</p>
+      </article>
+    </section>
+
+    <!-- Contact : le bouton affiche un message, aucune donnée n'est envoyée -->
+    <section aria-labelledby="titre-contact">
+      <h2 id="titre-contact">Contact</h2>
+      <button id="contact" type="button">Afficher le contact</button>
+      <p id="message" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Mathys · Site réalisé dans le cadre du cours « Concevoir des applications web intelligentes ».</p>
+  </footer>
+
+  <!-- Le JavaScript est chargé à la fin du body -->
+  <script src="./script.js"></script>
+</body>
+</html>
