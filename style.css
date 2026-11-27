@@ -8,6 +8,16 @@
   --bordure: #d0d7de;
 }
 
+/* Mode sombre (TP3) : on change seulement les variables de couleur */
+body.sombre {
+  --fond: #0d1117;
+  --carte: #161b22;
+  --texte: #e6edf3;
+  --texte-doux: #9198a1;
+  --accent: #4493f8;
+  --bordure: #30363d;
+}
+
 * { box-sizing: border-box; }
 
 body {
@@ -99,6 +109,23 @@ button:hover { opacity: 0.9; }
 
 /* Focus visible au clavier (accessibilité) */
 button:focus-visible { outline: 3px solid var(--texte); outline-offset: 2px; }
+
+/* Bouton du mode sombre, en haut à droite */
+.profil { position: relative; }
+
+.bouton-theme {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: var(--carte);
+  color: var(--texte);
+  border: 1px solid var(--bordure);
+  font-size: 0.9rem;
+  padding: 6px 12px;
+}
+
+/* Transition douce entre les deux thèmes */
+body, section, .bouton-theme { transition: background 0.3s, color 0.3s; }
 
 footer {
   text-align: center;
